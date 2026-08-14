@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      width: 100%;
+      min-height: 100vh;
+      background-image: url("images/hero4.png");
+      background-repeat: no-repeat;
+      background-repeat: none;
+      background-position: center top;
+    }
+    header {
+      background-color: #e3e6f3;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+    }
+    .logo a {
+      color: black;
+      font-weight: 900;
+      font-size: 30px;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+      padding: 12px 16px;
+      align-items: center;
+    }
+    nav ul {
+      display: flex;
+      list-style-type: none;
+      gap: 20px;
+    }
+    nav ul a {
+      text-decoration: none;
+      font-size: 18px;
+    }
+    nav ul a:hover {
+      border-bottom: 2px solid blue;
+      padding: 10px;
+      color: teal;
+    }
+    .btn button {
+      background-color: black;
+      color: white;
+      font-size: 18px;
+      padding: 8px 10px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+      }
+      nav {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+      }
+      nav ul {
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+        gap: 10px;
+      }
+
+      body {
+        background-image: url(images/banner/b17.jpg);
+        background-position: right top;
+      }
+    }
+  </style>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="#">LOGO</a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">home</a></li>
+          <li><a href="#">blog</a></li>
+          <li><a href="#">about</a></li>
+          <li><a href="#">contact</a></li>
+          <li><a href="#">services</a></li>
+        </ul>
+        <div class="btn">
+          <button>sign in</button>
+        </div>
+      </nav>
+    </header>
+  </body>
+</html>
